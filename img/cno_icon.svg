@@ -1,0 +1,66 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background gradient -->
+  <defs>
+    <radialGradient id="bgGrad" cx="50%" cy="50%">
+      <stop offset="0%" style="stop-color:#1e3a8a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0f172a;stop-opacity:1" />
+    </radialGradient>
+    
+    <radialGradient id="sphere1" cx="40%" cy="40%">
+      <stop offset="0%" style="stop-color:#60a5fa;stop-opacity:0.9" />
+      <stop offset="100%" style="stop-color:#2563eb;stop-opacity:0.7" />
+    </radialGradient>
+    
+    <radialGradient id="sphere2" cx="40%" cy="40%">
+      <stop offset="0%" style="stop-color:#818cf8;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#4f46e5;stop-opacity:0.6" />
+    </radialGradient>
+    
+    <radialGradient id="sphere3" cx="40%" cy="40%">
+      <stop offset="0%" style="stop-color:#a78bfa;stop-opacity:0.7" />
+      <stop offset="100%" style="stop-color:#7c3aed;stop-opacity:0.5" />
+    </radialGradient>
+    
+    <!-- Glow effect -->
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="200" height="200" fill="url(#bgGrad)" rx="20"/>
+  
+  <!-- Outer shell (C540 - largest) -->
+  <circle cx="100" cy="100" r="75" fill="none" stroke="url(#sphere3)" stroke-width="2.5" opacity="0.6" filter="url(#glow)"/>
+  
+   
+  <!-- Middle shell (C240) -->
+  <circle cx="100" cy="100" r="50" fill="none" stroke="url(#sphere2)" stroke-width="3" opacity="0.7" filter="url(#glow)"/>
+    
+  <!-- Inner shell (C60) -->
+  <circle cx="100" cy="100" r="28" fill="none" stroke="url(#sphere1)" stroke-width="3.5" opacity="0.85" filter="url(#glow)"/>
+  
+  <!-- Carbon atoms on inner shell -->
+  <g opacity="0.8">
+    <circle cx="100" cy="72" r="3" fill="#60a5fa"/>
+    <circle cx="119" cy="81" r="3" fill="#60a5fa"/>
+    <circle cx="119" cy="100" r="3" fill="#60a5fa"/>
+    <circle cx="119" cy="119" r="3" fill="#60a5fa"/>
+    <circle cx="100" cy="128" r="3" fill="#60a5fa"/>
+    <circle cx="81" cy="119" r="3" fill="#60a5fa"/>
+    <circle cx="81" cy="100" r="3" fill="#60a5fa"/>
+    <circle cx="81" cy="81" r="3" fill="#60a5fa"/>
+  </g>
+  
+  <!-- Core glow -->
+  <circle cx="100" cy="100" r="12" fill="#3b82f6" opacity="0.3" filter="url(#glow)"/>
+  <circle cx="100" cy="100" r="6" fill="#60a5fa" opacity="0.6"/>
+
+  
+  <!-- Label at bottom -->
+  <text x="100" y="190" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#94a3b8" text-anchor="middle">CNO Generator</text>
+</svg>

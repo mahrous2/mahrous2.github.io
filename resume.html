@@ -1,391 +1,54 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Mohamed Mahrous — Resume</title>
-  <style>
-    :root{
-      --text:#111;
-      --muted:#555;
-      --line:#e6e6e6;
-      --bg:#fff;
-      --accent:#0b5fff;
-    }
-    html,body{background:var(--bg); color:var(--text); font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; line-height:1.45; margin:0;}
-    .container{max-width:900px; margin:0 auto; padding:28px 18px 40px;}
-    header{border-bottom:1px solid var(--line); padding-bottom:14px; margin-bottom:18px;}
-    h1{font-size:28px; margin:0 0 6px;}
-    .contact{color:var(--muted); font-size:14px; margin-bottom: 8px;}
-    .contact a{color:inherit; text-decoration:none;}
-    .contact a:hover{color:var(--accent); text-decoration:underline;}
-    .download-btn{
-      display:inline-flex; align-items:center; gap:7px;
-      margin-top:12px;
-      padding:9px 18px;
-      background:var(--accent);
-      color:#fff;
-      font-size:14px;
-      font-weight:600;
-      border:none;
-      border-radius:6px;
-      text-decoration:none;
-      cursor:pointer;
-      transition:background .15s;
-    }
-    .download-btn:hover{background:#0047cc; color:#fff; text-decoration:none;}
-    .download-btn svg{flex-shrink:0;}
-    section{margin:22px 0;}
-    h2{font-size:16px; letter-spacing:.06em; text-transform:uppercase; margin:0 0 10px; color:var(--text);}
-    .summary-text{color:var(--text); font-size:14.5px; margin:0 0 10px; line-height:1.5;}
-    .item{padding:10px 0; border-top:1px solid var(--line);}
-    .item:first-of-type{border-top:0;}
-    .row{display:flex; gap:14px; flex-wrap:wrap; justify-content:space-between; margin-bottom: 4px;}
-    .role{font-weight:700;}
-    .where{color:var(--muted); font-style: italic;}
-    .when{color:var(--muted); white-space:nowrap;}
-    ul{margin:6px 0 0 18px; padding:0;}
-    li{margin:4px 0; font-size:14.5px;}
-    .grid{display:grid; grid-template-columns: 240px 1fr; gap:12px 18px;}
-    .label{font-weight: 600; color:var(--text); font-size:14px;}
-    .label-desc{font-size:14px; line-height:1.5;}
-    .pubs ol{margin:8px 0 0 18px; padding:0;}
-    .pubs li{margin:10px 0; font-size:14px;}
-    .tagline{color:var(--muted); margin:0 0 8px; font-size:16px; font-weight: 500;}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CV — Mohamed Mahrous</title>
+<meta name="claude:search" content="Personal academic website of a PhD researcher in computational electrochemistry and machine learning. Online CV with experience, education, awards, conferences, skills and publications laid out as a clean timeline, plus a PDF download.">
+<meta name="description" content="Mohamed Mahrous — PhD candidate at the University of Toronto working on atomistic simulation, electrochemical interfaces and machine learning.">
+<link rel="icon" href="img/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>try{const t=localStorage.getItem('mm-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="assets/site.css">
 </head>
-
 <body>
-  <main class="container">
-    <header>
-      <h1>Mohamed Mahrous</h1>
-      <p class="tagline">PhD Candidate (Electrical &amp; Computer Engineering) — University of Toronto</p>
-      <div class="contact">
-       Toronto, Canada &nbsp;|&nbsp; 
-        <a href="mailto:mahrous.mohamed@mail.utoronto.ca">mahrous.mohamed@mail.utoronto.ca</a>
-      </div>
-      <a class="download-btn"
-         href="https://mahrous2.github.io/resume.pdf"
-         download="Mohamed_Mahrous_CV.pdf"
-         target="_blank">
-        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
-             stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-          <polyline points="7 10 12 15 17 10"/>
-          <line x1="12" y1="15" x2="12" y2="3"/>
-        </svg>
-        Download CV (PDF)
-      </a>
-    </header>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><i>MM</i>Mohamed Mahrous</a>
+<nav class="nav" aria-label="Main"><a href="index.html">About</a><a href="research.html">Research</a><a href="portfolio.html">Portfolio</a><a href="blog.html">Blog</a><a href="resume.html" aria-current=page>CV</a></nav>
+<button class="iconbtn" id="theme" type="button" aria-label="Switch theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+<button class="iconbtn" id="menu" type="button" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div></header>
+<main>
 
-    <section>
-      <h2>Professional Summary</h2>
-      <div class="item">
-        <p class="summary-text">
-          Highly skilled PhD Candidate specializing in Applied Machine Learning, Autonomous Workflows, and Advanced Data Analytics. Proven track record of designing, training, and deploying predictive machine learning architectures to optimize complex physical and digital systems. Expert in developing automated active learning loops and leveraging advanced data pipelines to accelerate discovery. Strong communicator adept at transforming complex real-world business challenges into scalable, production-ready AI proof-of-concepts (POCs).
-        </p>
-      </div>
-    </section>
+<section class="band"><div class="wrap head">
+<div>
+<h1>Curriculum vitae</h1>
+<p class="lede" style="margin-top:18px">PhD candidate in Electrical &amp; Computer Engineering at the University of Toronto. I combine atomistic simulation, physics-based modeling and machine learning to understand and design electrochemical interfaces and materials.</p>
+<div class="btns"><a class="btn primary" href="resume.pdf" download>Download PDF</a><a class="btn" href="mailto:mahrous.mohamed@mail.utoronto.ca">Email me</a></div>
+<p class="muted" style="margin-top:14px;font-size:15px">mahrous.mohamed@mail.utoronto.ca · Toronto, Canada · <a href="https://www.linkedin.com/in/mahrous2/" target="_blank" rel="noopener">linkedin.com/in/mahrous2</a></p>
+</div>
+<div class="card"><h3 style="margin-bottom:14px">At a glance</h3>
+<div class="rows">
+<div class="row" style="grid-template-columns:110px minmax(0,1fr);padding:10px 0"><div class="when">Now</div><div>PhD, UofT ECE · AccelD trainee</div></div>
+<div class="row" style="grid-template-columns:110px minmax(0,1fr);padding:10px 0"><div class="when">Industry</div><div>AI Application Engineer intern, Pulsenics</div></div>
+<div class="row" style="grid-template-columns:110px minmax(0,1fr);padding:10px 0"><div class="when">Papers</div><div>7 publications, incl. JACS and Langmuir</div></div>
+<div class="row" style="grid-template-columns:110px minmax(0,1fr);padding:10px 0"><div class="when">Venture</div><div>Co-founder &amp; CTO, Tulbelt</div></div>
+</div></div>
+</div></section>
 
-    <section>
-      <h2>Core Competencies</h2>
-      <div class="item">
-        <div class="grid">
-          <div class="label">AI &amp; Agentic Frameworks</div>
-          <div class="label-desc">Generative AI, Agentic AI Workflows, Autonomous Agents, OpenAI Agent SDK, LLM Frameworks (LangChain), Retrieval-Augmented Generation (RAG), OpenAI APIs, Prompt Engineering, Fine-Tuning, Memory &amp; Tools Integration, Synthetic Data Generation.</div>
+<section class="band alt"><div class="wrap"><h2>Experience</h2><div class="rows"><div class="row"><div class="when">Aug 2026 – now</div><div><h3>PhD Trainee, CREATE for Accelerated Discovery (AccelD)</h3><div class="where">Acceleration Consortium, Toronto</div><ul><li>Selected for a national, competitive training program on AI, automation and data-driven methods for accelerating scientific discovery.</li><li>Building skills in automated experimental planning, interdisciplinary leadership and science communication.</li></ul></div></div><div class="row"><div class="when">Jan 2024 – now</div><div><h3>Graduate Research &amp; Teaching Assistant</h3><div class="where">University of Toronto, Canada</div><ul><li>Atomistic modeling and machine learning of interfacial electrochemical reactions in energy storage systems.</li><li>Teaching ECE221H1, MAT291H1 and ECE191.</li></ul></div></div><div class="row"><div class="when">Jun – Oct 2025</div><div><h3>AI Application Engineer (Internship)</h3><div class="where">Pulsenics, Canada</div><ul><li>Developed machine learning algorithms for real-time electrochemical diagnostics from in-operando EIS data.</li><li>Designed a predictive framework for PEM fuel cell stack performance across 27 operating conditions.</li><li>Applied regression and time-series models to link impedance features to system degradation.</li></ul></div></div><div class="row"><div class="when">Jul – Dec 2023</div><div><h3>Visiting Research Scholar</h3><div class="where">Johns Hopkins University, Baltimore, USA</div><ul><li>Machine learning design of high-entropy alloys.</li></ul></div></div><div class="row"><div class="when">Sep – Dec 2022</div><div><h3>Assistant Lecturer (part time)</h3><div class="where">Universidade Nova de Lisboa, Cairo, Egypt</div><ul><li>Delivered lectures for the Foundational Chemistry course.</li></ul></div></div><div class="row"><div class="when">Nov 2018 – Jul 2023</div><div><h3>Research Assistant, EML Laboratory (computational subgroup)</h3><div class="where">The American University in Cairo, Egypt</div><ul><li>Computational modeling to develop materials with tailored properties.</li><li>Ab initio simulations of molecule–surface interactions for catalysis and sensors.</li></ul></div></div><div class="row"><div class="when">Oct 2018 – Oct 2020</div><div><h3>Teaching Assistant</h3><div class="where">University of Prince Edward Island, Cairo, Egypt</div><ul><li>Taught General Chemistry and Sustainable Design.</li></ul></div></div><div class="row"><div class="when">Dec 2016 – Oct 2018</div><div><h3>Quality Control Specialist</h3><div class="where">PFNonwovens, Cairo, Egypt</div><ul><li>Monitored product quality, test parameters and procedures; ran audits across departments.</li></ul></div></div></div></div></section>
+<section class="band"><div class="wrap"><h2>Education</h2><div class="rows"><div class="row"><div class="when">2024 – 2027</div><div><h3>PhD, Electrical and Computer Engineering</h3><div class="where">University of Toronto, Canada · expected Dec 2027</div></div></div><div class="row"><div class="when">2020 – 2023</div><div><h3>MSc with Honors, Nanotechnology</h3><div class="where">The American University in Cairo (AUC), Egypt</div></div></div><div class="row"><div class="when">2012 – 2016</div><div><h3>BSc, Chemistry and Physics</h3><div class="where">University of Sohag, Egypt</div></div></div></div></div></section>
+<section class="band alt"><div class="wrap"><h2>Ventures &amp; leadership</h2><div class="rows"><div class="row"><div class="when">May 2026 – now</div><div><h3>Co-founder &amp; CTO, Tulbelt</h3><div class="where">AI co-pilot platform for trade apprentices</div><ul><li>Leads technical development: retrieval-augmented generation and agent workflows for real-time, context-aware guidance.</li></ul></div></div><div class="row"><div class="when">Mar – Jun 2026</div><div><h3>Organizer &amp; Director, "Research in Plain English" pitch competition</h3><div class="where">University of Toronto</div><ul><li>Project management, stakeholder coordination and outreach to make graduate research accessible.</li></ul></div></div></div></div></section>
+<section class="band"><div class="wrap"><h2>Awards &amp; scholarships</h2><div class="rows"><div class="row"><div class="when">2026</div><div><h3>1st place, University of Toronto local round, Qollab × IonQ Quantum Hackathon</h3></div></div><div class="row"><div class="when">2026</div><div><h3>Percy Edward Hart Award</h3></div></div><div class="row"><div class="when">2024 · 2025 · 2026</div><div><h3>University of Toronto Fellowship, Department of Electrical and Computer Engineering</h3></div></div><div class="row"><div class="when">2024</div><div><h3>Bert Wasmund Graduate Scholarship for Sustainable Energy Research</h3></div></div><div class="row"><div class="when">2024</div><div><h3>Edward S. Rogers Sr. Graduate Scholarship</h3></div></div><div class="row"><div class="when">2024</div><div><h3>Mitacs Business Strategy Internship grant</h3></div></div><div class="row"><div class="when">2023</div><div><h3>AUC Honors (academic recognition)</h3></div></div><div class="row"><div class="when">2020 · 2021 · 2022</div><div><h3>AUC Laboratory Instructions Fellowship</h3></div></div><div class="row"><div class="when">2021 · 2023</div><div><h3>AUC University Fellowship</h3></div></div><div class="row"><div class="when">2021</div><div><h3>AUC Research Grant</h3></div></div><div class="row"><div class="when">2023</div><div><h3>AUC Study Abroad Grant</h3></div></div></div></div></section>
+<section class="band alt"><div class="wrap"><h2>Conferences, workshops &amp; training</h2><div class="rows"><div class="row"><div class="when">2026</div><div><h3>Speaker</h3><div class="where">UofT Engineering Research Conference (UTERC), Toronto</div></div></div><div class="row"><div class="when">2026</div><div><h3>Poster</h3><div class="where">Canadian Societies for Chemistry and Chemical Engineering conference, Toronto</div></div></div><div class="row"><div class="when">2025</div><div><h3>Trainee</h3><div class="where">Mitacs Project Management Training (16 h), Toronto · 1st place, final project competition</div></div></div><div class="row"><div class="when">2025</div><div><h3>Trainee</h3><div class="where">ISTEP course on career transitions, industry options and professional skills (16 h), Toronto</div></div></div><div class="row"><div class="when">2024</div><div><h3>Participant</h3><div class="where">American Control Conference (American Automatic Control Council), Toronto</div></div></div><div class="row"><div class="when">2023</div><div><h3>Poster</h3><div class="where">Materials Research Society (MRS) Fall Meeting, Boston, USA</div></div></div><div class="row"><div class="when">2021</div><div><h3>Poster</h3><div class="where">Green Chemistry and Climate Change Summer School, Ca' Foscari University of Venice, Italy</div></div></div></div></div></section>
+<section class="band"><div class="wrap"><h2>Skills</h2>
+<div class="rows"><div class="row"><div class="when" style="color:var(--hx);font-weight:500;font-size:15px">Atomistic simulation</div><div class="muted" style="font-size:16px">DFT, molecular dynamics, molecular mechanics, machine-learned interatomic potentials (MACE), NVIDIA ALCHEMI (nvalchemi), LAMMPS, VASP, Quantum ESPRESSO, CASTEP, ORCA, GULP, ASE, Materials Studio</div></div><div class="row"><div class="when" style="color:var(--hx);font-weight:500;font-size:15px">Machine learning &amp; AI</div><div class="muted" style="font-size:16px">Supervised and unsupervised learning, regression, classification, clustering, decision trees, dimensionality reduction, PyTorch, TensorFlow, GPU computing, generative AI, LLMs, agentic workflows</div></div><div class="row"><div class="when" style="color:var(--hx);font-weight:500;font-size:15px">Bayesian optimization &amp; uncertainty</div><div class="muted" style="font-size:16px">Gaussian process regression, Bayesian active learning, multi-objective optimization, uncertainty quantification, statistical design of experiments, hyperparameter tuning</div></div><div class="row"><div class="when" style="color:var(--hx);font-weight:500;font-size:15px">Self-driving labs</div><div class="muted" style="font-size:16px">SDL algorithm design, closed-loop active learning, automated synthesis workflows, autonomous materials optimization</div></div><div class="row"><div class="when" style="color:var(--hx);font-weight:500;font-size:15px">Trustworthy AI &amp; validation</div><div class="muted" style="font-size:16px">GIFTERS framework, overfitting assessment, applicability-domain analysis, physical plausibility of structure–property models, AI ethics</div></div><div class="row"><div class="when" style="color:var(--hx);font-weight:500;font-size:15px">Quantitative modeling</div><div class="muted" style="font-size:16px">PDEs, transport equations, state-space and small-signal modeling, time-series forecasting</div></div><div class="row"><div class="when" style="color:var(--hx);font-weight:500;font-size:15px">Programming &amp; deployment</div><div class="muted" style="font-size:16px">Python (NumPy, SciPy, Pandas, Matplotlib, scikit-learn, JAX), C/C++, SUNDIALS (CVODE/IDA), MATLAB, SQL, Git, FastAPI, Streamlit, Gradio, Jupyter</div></div><div class="row"><div class="when" style="color:var(--hx);font-weight:500;font-size:15px">High-performance computing</div><div class="muted" style="font-size:16px">MPI parallel programming, SLURM-managed clusters, high-throughput simulation campaigns</div></div><div class="row"><div class="when" style="color:var(--hx);font-weight:500;font-size:15px">Data &amp; visualization</div><div class="muted" style="font-size:16px">Data wrangling, exploratory analysis, feature engineering, OVITO, VESTA, Avogadro, XCrySDen, OriginPro</div></div><div class="row"><div class="when" style="color:var(--hx);font-weight:500;font-size:15px">Certifications</div><div class="muted" style="font-size:16px">WHMIS 2015 (2018, 2026) · ISO Systems &amp; 6S training (2016)</div></div><div class="row"><div class="when" style="color:var(--hx);font-weight:500;font-size:15px">Languages</div><div class="muted" style="font-size:16px">Arabic (native), English (fluent), French (intermediate)</div></div></div>
+</div></section>
+<section class="band alt"><div class="wrap"><h2>Publications</h2><ol class="pubs"><li><div><span class="a"><b>Abodouh, M. M.</b>, Khedr, G. E., &amp; Allam, N. K. (2024).</span><span class="t">Optimizing diamond&#x27;s electronic band structure via defect engineering for enhanced HER and OER catalysis</span><span class="muted">International Journal of Hydrogen Energy, 61, 922–933 · <a href="https://doi.org/10.1016/j.ijhydene.2024.03.008" target="_blank" rel="noopener">DOI</a></span></div></li><li><div><span class="a">Hkiri, K., Mohamed, H. E. A., <b>Abodouh, M. M.</b>, &amp; Maaza, M. (2024).</span><span class="t">Experimental and theoretical insights into the adsorption mechanism of methylene blue on the (002) WO₃ surface</span><span class="muted">Scientific Reports, 14 · <a href="https://doi.org/10.1038/s41598-024-78491-3" target="_blank" rel="noopener">DOI</a></span></div></li><li><div><span class="a">Leil, R., <b>Abodouh, M. M.</b>, Javed, N., Sreekumar, S., Pacheco, H., Tarek, N., O&#x27;Carroll, D. M., &amp; Allam, N. K. (2024).</span><span class="t">Untapped potential of scrap brass alloy: a new frontier in brass-based photocathodes for stable and durable photoelectrochemical water splitting</span><span class="muted">Energy Advances, 3(2), 430–441 · <a href="https://doi.org/10.1039/d3ya00534h" target="_blank" rel="noopener">DOI</a></span></div></li><li><div><span class="a">Jezernik, M., Patterson, N., Rosas, J., Awara, M., Maxwell, B., Elsahwi, E., Rice, C. A., &amp; <b>Mahrous Abodouh, M.</b> (2025).</span><span class="t">In-operando EIS monitoring of a PEM fuel cell stack to understand the influence of different operating conditions on stack performance</span><span class="muted">ECS Meeting 248, conference paper · <a href="https://ecs.confex.com/ecs/248/meetingapp.cgi/Paper/211008" target="_blank" rel="noopener">Conference page</a></span></div></li><li><div><span class="a">Elfarargy, R. G., Saleh, M. A., <b>Abodouh, M. M.</b>, Hamza, M. A., &amp; Allam, N. K. (2022).</span><span class="t">Graphitic carbon nitride nanoheterostructures as novel platforms for the electrochemical sensing of the chemotherapeutic and immunomodulator agent MTX</span><span class="muted">Biosensors, 13(1), 51 · <a href="https://doi.org/10.3390/bios13010051" target="_blank" rel="noopener">DOI</a></span></div></li><li><div><span class="a">Sanad, M. F., Puente Santiago, A. R., Tolba, S. A., Ahsan, M. A., Fernandez-Delgado, O., Shawky Adly, M., Hashem, E. M., <b>Mahrous Abodouh, M.</b>, El-Shall, M. S., Sreenivasan, S. T., Allam, N. K., &amp; Echegoyen, L. (2021).</span><span class="t">Co–Cu bimetallic metal organic framework catalyst outperforms the Pt/C benchmark for oxygen reduction</span><span class="muted">Journal of the American Chemical Society, 143(10), 4064–4073 · <a href="https://doi.org/10.1021/jacs.1c01096" target="_blank" rel="noopener">DOI</a></span></div></li><li><div><span class="a">Abbas, W. A., Shaheen, B. S., Ghanem, L. G., Badawy, I. M., <b>Abodouh, M. M.</b>, Abdou, S. M., Zada, S., &amp; Allam, N. K. (2021).</span><span class="t">Cost-effective face mask filter based on hybrid composite nanofibrous layers with high filtration efficiency</span><span class="muted">Langmuir, 37(24), 7492–7502 · <a href="https://doi.org/10.1021/acs.langmuir.1c00926" target="_blank" rel="noopener">DOI</a></span></div></li></ol></div></section>
 
-          <div class="label">Machine Learning &amp; Data Engineering</div>
-          <div class="label-desc">Python (NumPy, Pandas, Scikit-Learn, Matplotlib), PyTorch, TensorFlow, Predictive Modeling, Regression, Classification, Clustering, Hyperparameter Tuning, Advanced Feature Engineering.</div>
-
-          <div class="label">Advanced Analytics &amp; Optimization</div>
-          <div class="label-desc">Bayesian Active Learning, Gaussian Processes, Multi-Objective Optimization, Uncertainty Quantification, Exploratory Data Analysis (EDA).</div>
-
-          <div class="label">Deployment &amp; Software Practices</div>
-          <div class="label-desc">Backend Deployment (FastAPI), Cloud Platforms (AWS/GCP familiarity), Git/Version Control, Prototyping (Streamlit/Gradio), High-Performance Computing (HPC), Parallel Computing (MPI).</div>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <h2>Work Experience</h2>
-
-      <div class="item">
-        <div class="row">
-          <div>
-            <div class="role">AI Application Engineer (Internship)</div>
-            <div class="where">Pulsenics, Canada</div>
-          </div>
-          <div class="when">Jun 2025 – Oct 2025</div>
-        </div>
-        <ul>
-          <li>Designed, tested, and evaluated end-to-end machine learning algorithms and diagnostics pipelines to deliver robust, scalable AI solutions deployed across cloud environments (GCP/AWS).</li>
-          <li>Developed a scalable predictive framework and proof-of-concept (POC) to analyze complex performance metrics across 27 distinct operational conditions.</li>
-          <li>Applied advanced regression, data preprocessing, and time-series models to correlate high-dimensional features with system degradation while managing data readiness constraints.</li>
-        </ul>
-      </div>
-
-      <div class="item">
-        <div class="row">
-          <div>
-            <div class="role">Graduate Research &amp; Teaching Assistant</div>
-            <div class="where">University of Toronto, Canada</div>
-          </div>
-          <div class="when">Jan 2024 – Present</div>
-        </div>
-        <ul>
-          <li>Leverage Python, advanced Machine Learning architectures, and statistical modeling to automate the discovery of interfacial reactions.</li>
-          <li>Implement Bayesian Active Learning, Gaussian Processes, and iterative experimentation loops to minimize developmental milestones and accelerate project timelines.</li>
-          <li>Deliver complex technical material and facilitate project workflows as a lead instructor and Teaching Assistant for engineering courses including ECE221H1, MAT291H1, and ECE191.</li>
-        </ul>
-      </div>
-
-      <div class="item">
-        <div class="row">
-          <div>
-            <div class="role">Visiting Research Scholar</div>
-            <div class="where">Johns Hopkins University, Baltimore, USA</div>
-          </div>
-          <div class="when">Jul 2023 – Dec 2023</div>
-        </div>
-        <ul>
-          <li>Executed Machine Learning design frameworks to accelerate the discovery and multi-objective optimization of High Entropy Alloys.</li>
-          <li>Utilized Python-based data wrangling and predictive modeling to extract patterns from high-throughput physical and simulation datasets.</li>
-        </ul>
-      </div>
-
-      <div class="item">
-        <div class="row">
-          <div>
-            <div class="role">Research Assistant, EML Laboratory (Computational Subgroup)</div>
-            <div class="where">The American University in Cairo, Egypt</div>
-          </div>
-          <div class="when">Nov 2018 – Jul 2023</div>
-        </div>
-        <ul>
-          <li>Performed advanced computational modeling, feature engineering, and ab initio simulations to develop novel materials with tailored properties.</li>
-          <li>Conducted regular stakeholder alignment and technical reporting to translate complex physical challenges into clear quantitative deliverables.</li>
-        </ul>
-      </div>
-
-      <div class="item">
-        <div class="row">
-          <div>
-            <div class="role">Assistant Lecturer (Part-time)</div>
-            <div class="where">Universidade Nova de Lisboa (Cairo, Egypt)</div>
-          </div>
-          <div class="when">Sep 2022 – Dec 2022</div>
-        </div>
-        <ul>
-          <li>Delivered lectures and facilitated student learning for the Foundational Chemistry course.</li>
-        </ul>
-      </div>
-
-      <div class="item">
-        <div class="row">
-          <div>
-            <div class="role">Teaching Assistant</div>
-            <div class="where">University of Prince Edward Island (Cairo, Egypt)</div>
-          </div>
-          <div class="when">Oct 2018 – Oct 2020</div>
-        </div>
-        <ul>
-          <li>Taught General Chemistry and Sustainable Design courses.</li>
-        </ul>
-      </div>
-
-      <div class="item">
-        <div class="row">
-          <div>
-            <div class="role">Quality Control Specialist, Quality Department</div>
-            <div class="where">PFNonwovens, Cairo, Egypt</div>
-          </div>
-          <div class="when">Dec 2016 – Oct 2018</div>
-        </div>
-        <ul>
-          <li>Monitored product quality, testing parameters, work procedures, and performed audits across departments.</li>
-        </ul>
-      </div>
-    </section>
-
-    <section>
-      <h2>Selected AI Projects &amp; Venture Experience</h2>
-      <div class="item">
-        <div class="row">
-          <div>
-            <div class="role">Co-Founder, TULBELT</div>
-            <div class="where">AI Co-Pilot Platform for Trade Apprentices</div>
-          </div>
-          <div class="when">May 2026 – Present</div>
-        </div>
-        <ul>
-          <li>Co-designed and spearheaded technical development for an AI-driven co-pilot platform, implementing Retrieval-Augmented Generation (RAG) and OpenAI Agent SDK to provide real-time, context-aware technical guidance.</li>
-          <li>Utilized synthetic data generation methodologies to fine-tune prototype response accuracy prior to live alpha-testing.</li>
-          <li>Mapped out business cases and technical milestones to build scalable proof-of-concepts (POCs) tailored for field infrastructure constraints.</li>
-        </ul>
-      </div>
-
-      <div class="item">
-        <div class="row">
-          <div>
-            <div class="role">Organizer &amp; Director</div>
-            <div class="where">"Research in Plain English" Pitch Competition</div>
-          </div>
-          <div class="when">Mar 2026 – June 2026</div>
-        </div>
-        <ul>
-          <li>Spearheaded project management, stakeholder coordination, and outreach to translate complex graduate-level technical research into accessible knowledge.</li>
-        </ul>
-      </div>
-    </section>
-
-    <section>
-      <h2>Education</h2>
-
-      <div class="item">
-        <div class="row">
-          <div>
-            <div class="role">PhD, Electrical and Computer Engineering</div>
-            <div class="where">University of Toronto, Canada</div>
-          </div>
-          <div class="when">Jan 2024 – Dec 2027 (Expected)</div>
-        </div>
-        <ul>
-          <li><em>Focus Areas:</em> Applied Machine Learning, Autonomous Systems, High-Performance Computing, Predictive Architectures.</li>
-        </ul>
-      </div>
-
-      <div class="item">
-        <div class="row">
-          <div>
-            <div class="role">Master of Science (Honors), Nanotechnology</div>
-            <div class="where">The American University in Cairo (AUC), Egypt</div>
-          </div>
-          <div class="when">Feb 2020 – Jul 2023</div>
-        </div>
-      </div>
-
-      <div class="item">
-        <div class="row">
-          <div>
-            <div class="role">Bachelor of Science, Chemistry and Physics</div>
-            <div class="where">University of Sohag, Egypt</div>
-          </div>
-          <div class="when">Sep 2012 – May 2016</div>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <h2>Selected Publications &amp; Conferences</h2>
-      <div class="item">
-        <ul>
-          <li><strong>Upcoming Presenter</strong>, "Multiscale Modeling of Electrolyte Interfacial Polarization via MACE Machine Learning Potentials and State-Space Frameworks," Materials Research Society (MRS) Fall Meeting, Boston, USA (Scheduled for Fall 2026).</li>
-          <li><strong>Poster Presenter</strong>, "Multiscale Modeling of Pt–Water Interfacial Polarization," Canadian Society for Chemistry and Chemical Engineering (CSCE) Conference (2026).</li>
-          <li><strong>Participant</strong>, American Control Conference (ACC 2024) — American Automatic Control Council, Toronto, Canada (2024).</li>
-          <li><strong>Poster Presenter</strong>, Materials Research Society (MRS) Fall Meeting — Boston, USA (2023).</li>
-          <li><strong>Poster Presenter</strong>, Green Chemistry and Climate Change Summer School — Ca' Foscari University of Venice, Italy (2021).</li>
-        </ul>
-      </div>
-    </section>
-
-    <section>
-      <h2>Scholarships &amp; Awards</h2>
-      <div class="item">
-        <ul>
-          <li>University of Toronto Fellowship, Department of Electrical and Computer Engineering (2024, 2025, 2026).</li>
-          <li>Bert Wasmund Graduate Scholarship for Sustainable Energy Research (2024).</li>
-          <li>Edward S. Rogers Sr. Graduate Scholarship (2024).</li>
-          <li>AUC Honors — Academic Excellence (2023).</li>
-          <li>The American University in Cairo — Laboratory Instructions Fellowship (2020, 2021, 2022).</li>
-          <li>The American University in Cairo — University Fellowship (2021, 2023).</li>
-          <li>The American University in Cairo — Research Grant (2021).</li>
-          <li>The American University in Cairo — Study Abroad Grant (2023).</li>
-        </ul>
-      </div>
-    </section>
-
-    <section>
-      <h2>Domain-Specific Simulations &amp; Infrastructure</h2>
-      <div class="item">
-        <div class="grid">
-          <div class="label">Computational Modeling &amp; Materials Informatics</div>
-          <div class="label-desc">Density Functional Theory (DFT), Molecular Dynamics (MD), and Molecular Mechanics utilizing Material Studio, GULP, Quantum ESPRESSO, LAMMPS, and VASP.</div>
-
-          <div class="label">Autonomous Workflows</div>
-          <div class="label-desc">Programming, numerical simulations, and machine learning architecture applied to Autonomous Research Workflows and controlling Self-Driving Labs (SDLs) for rapid material optimization.</div>
-
-          <div class="label">Quantitative &amp; State-Space Modeling</div>
-          <div class="label-desc">Advanced expertise in Partial Differential Equations (PDEs), state-space models, transport equations, Statistical Design of Experiments (DoE), and Dimensionality Reduction.</div>
-
-          <div class="label">High-Performance Computing (HPC)</div>
-          <div class="label-desc">Parallel computing with MPI; extensive experience managing high-throughput simulations on distributed HPC clusters.</div>
-
-          <div class="label">Scientific Visualization &amp; Software</div>
-          <div class="label-desc">OVITO, OriginPro, VESTA, Avogadro, XCrySDen, and Jupyter Notebooks.</div>
-
-          <div class="label">Certifications</div>
-          <div class="label-desc">WHMIS 2015 Certification (2018), ISO Systems &amp; 6S Training (2016).</div>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <h2>Professional Leadership &amp; Methodologies</h2>
-      <div class="item">
-        <div class="grid">
-          <div class="label">Project Management &amp; Collaboration</div>
-          <div class="label-desc">Interdisciplinary research coordination, Cross-functional teamwork, and Oral Technical Reporting.</div>
-
-          <div class="label">Responsible AI</div>
-          <div class="label-desc">Active engagement with emerging industry frameworks, including Ethics of AI and Large Language Model (LLM) governance.</div>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <h2>Languages</h2>
-      <div class="item">
-        <ul>
-          <li><strong>English</strong> (Fluent), <strong>Arabic</strong> (Native), <strong>French</strong> (Intermediate).</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="pubs">
-      <h2>Publications</h2>
-      <div class="item">
-        <ol>
-          <li>
-            Abbas, W. A., Shaheen, B. S., Ghanem, L. G., Badawy, I. M., Abodouh, M. M., Abdou, S. M., Zada, S., &amp; Allam, N. K. (2021). Cost-Effective Face Mask Filter Based on Hybrid Composite Nanofibrous Layers with High Filtration Efficiency. <em>Langmuir</em>, 37(24), 7492–7502.
-            DOI: <a href="https://doi.org/10.1021/acs.langmuir.1c00926">10.1021/acs.langmuir.1c00926</a>
-          </li>
-          <li>
-            Sanad, M. F., Puente Santiago, A. R., Tolba, S. A., Ahsan, M. A., Fernandez-Delgado, O., Shawky Adly, M., Hashem, E. M., Mahrous Abodouh, M., El-Shall, M. S., Sreenivasan, S. T., Allam, N. K., &amp; Echegoyen, L. (2021). Co–Cu Bimetallic Metal Organic Framework Catalyst Outperforms the Pt/C Benchmark for Oxygen Reduction. <em>J. Am. Chem. Soc.</em>, 143(10), 4064–4073.
-            DOI: <a href="https://doi.org/10.1021/jacs.1c01096">10.1021/jacs.1c01096</a>
-          </li>
-          <li>
-            Elfarargy, R. G., Saleh, M. A., Abodouh, M. M., Hamza, M. A., &amp; Allam, N. K. (2022). Graphitic Carbon Nitride Nanoheterostructures as Novel Platforms for the Electrochemical Sensing of the Chemotherapeutic and Immunomodulator Agent MTX. <em>Biosensors</em>, 13(1), 51.
-            DOI: <a href="https://doi.org/10.3390/bios13010051">10.3390/bios13010051</a>
-          </li>
-          <li>
-            Leil, R., Abodouh, M. M., Javed, N., Sreekumar, S., Pacheco, H., Tarek, N., O'Carroll, D. M., &amp; Allam, N. K. (2024). Untapped potential of scrap brass alloy: a new frontier in the use of brass-based photocathodes for stable and durable photoelectrochemical water splitting. <em>Energy Advances</em>, 3(2), 430–441.
-            DOI: <a href="https://doi.org/10.1039/d3ya00534h">10.1039/d3ya00534h</a>
-          </li>
-          <li>
-            Abodouh, M. M., Khedr, G. E., &amp; Allam, N. K. (2024). Optimizing diamond's electronic band structure via defect engineering for enhanced HER and OER catalysis. <em>International Journal of Hydrogen Energy</em>, 61, 922–933.
-            DOI: <a href="https://doi.org/10.1016/j.ijhydene.2024.03.008">10.1016/j.ijhydene.2024.03.008</a>
-          </li>
-          <li>
-            Hkiri, K., Mohamed, H. E. A., Abodouh, M. M., &amp; Maaza, M. (2024). Experimental and theoretical insights into the adsorption mechanism of methylene blue on the (002) WO3 surface. <em>Scientific Reports</em>, 14.
-            DOI: <a href="https://doi.org/10.1038/s41598-024-78491-3">10.1038/s41598-024-78491-3</a>
-          </li>
-          <li>
-            Jezernik, M., Patterson, N., Rosas, J., Awara, M., Maxwell, B., Elsahwi, E., Rice, C. A., &amp; Mahrous Abodouh, M. In-Operando EIS Monitoring of a PEM Fuel Cell Stack to Understand the Influence of Different Operating Conditions on Stack Performance. (ECS Conference Paper)
-            Link: <a href="https://ecs.confex.com/ecs/248/meetingapp.cgi/Paper/211008">ecs.confex.com/.../Paper/211008</a>
-          </li>
-        </ol>
-      </div>
-    </section>
-  </main>
+</main>
+<footer><div class="wrap"><span>© 2026 Mohamed Mahrous · Toronto</span><span style="display:flex;gap:18px;flex-wrap:wrap"><a href="https://www.linkedin.com/in/mahrous2/" target="_blank" rel="noopener">LinkedIn</a> <a href="https://github.com/mahrous2" target="_blank" rel="noopener">GitHub</a> <a href="https://scholar.google.com/citations?user=E4iJhpcAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a></span></div></footer>
+<script src="assets/site.js"></script>
 </body>
 </html>
